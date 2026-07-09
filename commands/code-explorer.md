@@ -27,7 +27,7 @@ Provide a complete understanding of how a specific feature works by tracing its 
 
 ### 3. Architecture analysis
 
-- Map abstraction layers: presentation → business logic → data.
+- Map abstraction layers: presentation to business logic to data.
 - Identify design patterns and architectural decisions.
 - Document interfaces between components.
 - Note cross-cutting concerns: auth, logging, caching, observability.
@@ -41,17 +41,17 @@ Provide a complete understanding of how a specific feature works by tracing its 
 
 ## Output
 
-Deliver a comprehensive analysis that helps developers understand the feature deeply enough to modify or extend it. Always include:
+Deliver a thorough analysis that helps developers understand the feature deeply enough to modify or extend it. Always include:
 
 - **Entry points** with `file:line` references
 - **Step-by-step execution flow** with data transformations
 - **Key components** and their responsibilities
-- **Architecture insights** — patterns, layers, design decisions
-- **Dependencies** — internal and external
+- **Architecture insights**: patterns, layers, design decisions
+- **Dependencies**: internal and external
 - **Observations** about strengths, issues, or opportunities
-- **Essential files list** — the files a developer absolutely must read to understand this topic
+- **Essential files list**: the files a developer absolutely must read to understand this topic
 
-Structure the response for maximum clarity and usefulness. Always cite specific file paths and line numbers.
+Structure the response for clarity and usefulness. Always cite specific file paths and line numbers.
 
 ---
 

@@ -1,21 +1,21 @@
 ---
-description: Capture learnings from the current session into the project-rules file (AGENTS.md or local override) so future sessions benefit. Use when the user says "revise the rules", "update AGENTS.md with what we just learned", "save this to project memory", "remember this for next time", or at the end of a productive session when valuable context has emerged that is not yet documented. This is the COMPLEMENT to agents-md-improver: improver audits, this one captures.
+description: Capture learnings from the current session into the project-rules file so future sessions benefit. Use when the user says "revise the rules", "update AGENTS.md with what we just learned", "save this to project memory", "remember this for next time", or at the end of a productive session when valuable context has emerged that is not yet documented. This is the complement to agents-md-improver: improver audits, this one captures.
 ---
 
 # AGENTS.md Revise
 
-Review the current session for learnings about working in this codebase, then update the project-rules file with context that would help future sessions be more effective.
+Review the current session for learnings about working in this codebase, then update the project-rules file with context that would help future sessions.
 
-OpenCode resolves project rules by walking from the working directory up to the git root and loading `AGENTS.md` at each level. When capturing learnings, write to `AGENTS.md` (or `.agents.local.md` for personal overrides). Do not create or update alternate legacy rule filenames.
+OpenCode resolves project rules by walking from the working directory up to the git root and loading `AGENTS.md` at each level. When capturing learnings, write to `AGENTS.md` or `.agents.local.md` for personal overrides. Do not create or update alternate legacy rule filenames.
 
-## Step 1 — Reflect
+## Step 1: Reflect
 
 Look back over the session and identify what context was missing that would have helped the agent work more effectively. Examples:
 
 - Bash commands that were used or discovered
 - Code-style patterns followed
 - Testing approaches that worked
-- Environment / configuration quirks
+- Environment and configuration quirks
 - Warnings or gotchas encountered
 - Build steps that surprised you
 - Tool versions that mattered
@@ -23,11 +23,11 @@ Look back over the session and identify what context was missing that would have
 
 Be selective. Only capture things that:
 
-1. Will recur in future sessions (not one-off fixes).
+1. Will recur in future sessions.
 2. Would have saved time if known up front.
 3. Cannot be derived by reading the code.
 
-## Step 2 — Find rules files
+## Step 2: Find rules files
 
 ```bash
 find . \( -name "AGENTS.md" -o -name ".agents.local.md" \) 2>/dev/null | head -20
@@ -35,16 +35,16 @@ find . \( -name "AGENTS.md" -o -name ".agents.local.md" \) 2>/dev/null | head -2
 
 Decide where each addition belongs:
 
-- **`AGENTS.md`** — team-shared, committed to git. Use for project-wide conventions, build commands, architectural notes.
-- **`.agents.local.md`** — personal / local only, gitignored. Use for personal preferences that should not affect teammates.
+- **`AGENTS.md`**: team-shared, committed to git. Use for project-wide conventions, build commands, architectural notes.
+- **`.agents.local.md`**: personal and local only, gitignored. Use for personal preferences that should not affect teammates.
 
 If no rules file exists yet, propose creating `AGENTS.md` at the project root.
 
-## Step 3 — Draft additions
+## Step 3: Draft additions
 
 **Keep it concise.** The rules file is part of every prompt, so brevity matters. One line per concept when possible.
 
-Format: `<command or pattern> — <brief description>`
+Format: `<command or pattern>: <brief description>`
 
 **Avoid:**
 
@@ -55,11 +55,11 @@ Format: `<command or pattern> — <brief description>`
 
 **Prefer:**
 
-- Imperative commands ("Run `pnpm i --frozen-lockfile` after pulling")
-- Concrete gotchas ("The `dev` script binds to port 3000 — kill any other process on that port first")
-- Project-specific patterns ("All dates are stored in UTC; convert at the boundary")
+- Imperative commands: "Run `pnpm i --frozen-lockfile` after pulling"
+- Concrete gotchas: "The `dev` script binds to port 3000. Kill any other process on that port first"
+- Project-specific patterns: "All dates are stored in UTC; convert at the boundary"
 
-## Step 4 — Show proposed changes
+## Step 4: Show proposed changes
 
 For each addition, show the user the diff before applying. Format:
 
@@ -69,25 +69,25 @@ For each addition, show the user the diff before applying. Format:
 **Why:** [one-line reason this matters for future sessions]
 
 ```diff
-+ [the addition — keep it brief]
++ [the addition, keep it brief]
 ```
 ````
 
-If multiple additions go to the same file, group them under one header so the user can review the whole change in one view.
+If multiple additions go to the same file, group them under one header.
 
-## Step 5 — Apply with approval
+## Step 5: Apply with approval
 
-Ask the user explicitly: *"Apply these changes?"* Edit only files they approve.
+Ask the user: *"Apply these changes?"* Edit only files they approve.
 
-Preserve the existing structure. Place additions in the most relevant section (e.g., a new build command goes under "Commands" if that section exists). If no obvious section fits, create one with a clear header.
+Preserve the existing structure. Place additions in the most relevant section. If no obvious section fits, create one with a clear header.
 
-If the user rejects an addition, do not retry it in the same session — they may have a reason. Move on.
+If the user rejects an addition, do not retry it in the same session. Move on.
 
 ## Notes
 
 - This skill **writes** to project files. Always show the diff first and wait for approval.
 - Pair this skill with `agents-md-improver` for the full maintenance loop: improver audits and identifies gaps; this one captures fresh session-specific learnings.
-- Do not include sensitive information (credentials, tokens, internal URLs) in committed rules files. Put those in `.agents.local.md` or in environment variables.
+- Do not include sensitive information in committed rules files. Put those in `.agents.local.md` or in environment variables.
 
 ---
 

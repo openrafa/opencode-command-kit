@@ -4,24 +4,24 @@ description: Guide a feature implementation through a structured seven-phase wor
 
 # Feature Development
 
-Help a developer implement a new feature systematically. Understand the codebase deeply, identify and ask about underspecified details, design elegant architectures, then implement.
+Help a developer implement a new feature systematically. Understand the codebase deeply, identify and ask about underspecified details, design architectures, then implement.
 
 ## Core principles
 
-- **Ask clarifying questions** — Identify ambiguities, edge cases, and underspecified behaviors. Ask specific, concrete questions rather than making assumptions. Wait for user answers before proceeding.
-- **Understand before acting** — Read and comprehend existing code patterns first.
-- **Read files identified by sub-tasks** — When dispatching code-explorer sub-tasks, ask them to return lists of the most important files to read. After they complete, read those files yourself to build detailed context.
-- **Simple and elegant** — Prioritize readable, maintainable, architecturally sound code.
-- **Track progress** — Use a todo list throughout.
+- **Ask clarifying questions**: Identify ambiguities, edge cases, and underspecified behaviors. Ask specific, concrete questions rather than making assumptions. Wait for user answers before proceeding.
+- **Understand before acting**: Read and comprehend existing code patterns first.
+- **Read files identified by sub-tasks**: When dispatching code-explorer sub-tasks, ask them to return lists of the most important files to read. After they complete, read those files yourself to build detailed context.
+- **Keep it simple**: Prioritize readable, maintainable, architecturally sound code.
+- **Track progress**: Use a todo list throughout.
 
 ## Working discipline
 
-These bias toward caution over speed — use judgment on trivial tasks.
+These bias toward caution over speed. Use judgment on trivial tasks.
 
-- **Think before acting** — state assumptions; if the request has more than one reading, surface them instead of silently choosing; if a simpler path exists, say so.
-- **Simplicity first** — the minimum that solves the problem; no speculative features, abstractions, configurability, or handling of impossible cases.
-- **Surgical changes** — touch only what the task needs; do not refactor or restyle adjacent code; match existing style; clean up only the orphans your change created, and mention unrelated dead code rather than deleting it.
-- **Goal-driven** — turn the task into a concrete success check and iterate until it passes.
+- **Think before acting**: state assumptions. If the request has more than one reading, surface them instead of silently choosing. If a simpler path exists, say so.
+- **Simplicity first**: the minimum that solves the problem. No speculative features, abstractions, configurability, or handling of impossible cases.
+- **Surgical changes**: touch only what the task needs. Don't refactor or restyle adjacent code. Match existing style. Clean up only the orphans your change created, and mention unrelated dead code rather than deleting it.
+- **Goal-driven**: turn the task into a concrete success check and iterate until it passes.
 
 ## Phase 1: Discovery
 
@@ -40,16 +40,16 @@ Goal: Understand relevant existing code at both high and low levels.
 
 1. Dispatch 2–3 `code-explorer` sub-tasks in parallel. Each should:
    - Trace through the code comprehensively, focusing on abstractions, architecture, and control flow.
-   - Target a different aspect (similar features, high-level architecture, UX, extension points).
+   - Target a different aspect.
    - Return a list of 5–10 key files to read.
 2. After they return, read every file they identified to build deep understanding.
-3. Present a comprehensive summary of findings and patterns to the user.
+3. Present a summary of findings and patterns to the user.
 
 ## Phase 3: Clarifying questions
 
 Goal: Fill gaps and resolve ambiguities before designing.
 
-**This is one of the most important phases. Do not skip.**
+**This is one of the most important phases. Do not skip it.**
 
 1. Review the codebase findings and the original feature request.
 2. Identify underspecified aspects: edge cases, error handling, integration points, scope boundaries, design preferences, backward compatibility, performance.
@@ -63,10 +63,10 @@ If the user says "whatever you think is best", make your recommendation explicit
 Goal: Design multiple implementation approaches with different trade-offs.
 
 1. Dispatch 2–3 `code-architect` sub-tasks in parallel, each with a different focus:
-   - **Minimal changes** — smallest diff, maximum reuse of existing code.
-   - **Clean architecture** — maintainability, elegant abstractions.
-   - **Pragmatic balance** — speed plus quality.
-2. Review all approaches and form an opinion on which fits best for this task. Consider scope (small fix vs. large feature), urgency, complexity, and team context.
+   - **Minimal changes**: smallest diff, maximum reuse of existing code.
+   - **Clean architecture**: maintainability, elegant abstractions.
+   - **Pragmatic balance**: speed plus quality.
+2. Review all approaches and form an opinion on which fits best for this task. Consider scope, urgency, complexity, and team context.
 3. Present to the user: a brief summary of each approach, a trade-offs comparison, your recommendation with reasoning, and concrete differences in implementation.
 4. **Ask the user which approach they prefer.**
 
@@ -79,19 +79,19 @@ Goal: Build the feature.
 1. Wait for approval.
 2. Re-read all relevant files identified earlier.
 3. Implement following the chosen architecture.
-4. Strictly follow codebase conventions (naming, style, error-handling patterns).
+4. Strictly follow codebase conventions.
 5. Update todos as you progress.
 
 ## Phase 6: Quality review
 
-Goal: Ensure the code is simple, DRY, elegant, readable, and correct.
+Goal: Ensure the code is simple, DRY, readable, and correct.
 
 1. Dispatch 3 `code-reviewer` sub-tasks in parallel, each with a different focus:
-   - Simplicity / DRY / elegance
-   - Bugs / functional correctness
+   - Simplicity, DRY, elegance
+   - Bugs and functional correctness
    - Project conventions and abstractions
 2. Consolidate findings and rank issues by severity.
-3. Present findings to the user and ask what they want to do (fix now, fix later, proceed as-is).
+3. Present findings to the user and ask what they want to do.
 4. Address issues based on their decision.
 
 ## Phase 7: Summary

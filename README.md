@@ -2,23 +2,21 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-Portable OpenCode **slash commands** and a small **agent** persona. Install from
-scratch into `~/.config/opencode/` — no live provider config included.
+Portable OpenCode **slash commands** and a small **agent** persona. Install from scratch into `~/.config/opencode/` — no live provider config included.
 
-**Suite hub:** [opencode-methodology](https://github.com/openrafa/opencode-methodology)
-→ full path: [Install from scratch](https://github.com/openrafa/opencode-methodology/blob/main/docs/install-from-scratch.md).
+**Suite hub:** [opencode-methodology](https://github.com/openrafa/opencode-methodology) → full path: [Install from scratch](https://github.com/openrafa/opencode-methodology/blob/main/docs/install-from-scratch.md).
 
-## Attribution (highlight)
+## Attribution
 
 | Kind | Upstream |
 | --- | --- |
 | **Adapted from** (11 commands) | [waybarrios/opencode-power-pack](https://github.com/waybarrios/opencode-power-pack) (MIT) |
 | Skill lineage behind that port | [anthropics/skills](https://github.com/anthropics/skills), [anthropics/claude-code](https://github.com/anthropics/claude-code) |
-| **Original** to this kit | `commit`, `commit-push-pr`, `clean_gone`, `simplify` |
+| Written for this kit | `commit`, `commit-push-pr`, `clean_gone`, `simplify` |
 
 Details: [`docs/attribution.md`](docs/attribution.md) · [中文](docs/attribution.zh-CN.md).
 
-## Getting started (from zero)
+## Getting started
 
 1. Install [OpenCode](https://opencode.ai). Optional: [OMOS](https://github.com/code-yeongyu/oh-my-openagent) via `bunx oh-my-openagent install`.
 2. Clone and review:
@@ -40,8 +38,7 @@ bash scripts/install.sh
 4. Reload OpenCode. Try `/code-review`, `/feature-dev`, `/agents-md-improver`, or `/commit`.
 5. Keep team conventions in repo-root **`AGENTS.md`** only.
 
-Custom target: `bash scripts/install.sh --target /path/to/opencode-config`
-(see [`examples/install-layout.md`](examples/install-layout.md)).
+Custom target: `bash scripts/install.sh --target /path/to/opencode-config` (see [`examples/install-layout.md`](examples/install-layout.md)).
 
 ## What lands on disk
 
@@ -51,8 +48,7 @@ Custom target: `bash scripts/install.sh --target /path/to/opencode-config`
 └── agents/       # ponytail.md
 ```
 
-The installer does **not** write `opencode.json`, install plugins, or touch
-providers.
+The installer does **not** write `opencode.json`, install plugins, or touch providers.
 
 ## Contents
 

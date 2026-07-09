@@ -2,23 +2,21 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-可移植的 OpenCode **slash commands** 与轻量 **agent** persona。从零安装到
-`~/.config/opencode/`——不包含任何 live provider 配置。
+可移植的 OpenCode **slash commands** 与轻量 **agent** persona。从零安装到 `~/.config/opencode/`，不包含任何 live provider 配置。
 
-**套件入口：** [opencode-methodology](https://github.com/openrafa/opencode-methodology)
-→ 完整路径：[从零安装](https://github.com/openrafa/opencode-methodology/blob/main/docs/install-from-scratch.zh-CN.md)。
+**套件入口：** [opencode-methodology](https://github.com/openrafa/opencode-methodology) → 完整路径：[从零安装](https://github.com/openrafa/opencode-methodology/blob/main/docs/install-from-scratch.zh-CN.md)。
 
-## 归属说明（请突出致谢）
+## 归属说明
 
 | 类型 | 上游 |
 | --- | --- |
 | **改编自**（11 个命令） | [waybarrios/opencode-power-pack](https://github.com/waybarrios/opencode-power-pack)（MIT） |
 | 该移植背后的 skill 谱系 | [anthropics/skills](https://github.com/anthropics/skills)、[anthropics/claude-code](https://github.com/anthropics/claude-code) |
-| **本套件原创** | `commit`、`commit-push-pr`、`clean_gone`、`simplify` |
+| 为本套件编写 | `commit`、`commit-push-pr`、`clean_gone`、`simplify` |
 
 详情：[`docs/attribution.zh-CN.md`](docs/attribution.zh-CN.md) · [English](docs/attribution.md)。
 
-## 快速开始（从零）
+## 快速开始
 
 1. 安装 [OpenCode](https://opencode.ai)。可选：[OMOS](https://github.com/code-yeongyu/oh-my-openagent)（`bunx oh-my-openagent install`）。
 2. 克隆并 review：
@@ -40,8 +38,7 @@ bash scripts/install.sh
 4. 重载 OpenCode。试用 `/code-review`、`/feature-dev`、`/agents-md-improver` 或 `/commit`。
 5. 团队约定只写在仓库根目录的 **`AGENTS.md`**。
 
-自定义目标：`bash scripts/install.sh --target /path/to/opencode-config`
-（见 [`examples/install-layout.md`](examples/install-layout.md)）。
+自定义目标：`bash scripts/install.sh --target /path/to/opencode-config`（见 [`examples/install-layout.md`](examples/install-layout.md)）。
 
 ## 会落到磁盘的内容
 

@@ -31,7 +31,7 @@
 - `security-review.md`
 - `skill-creator.md`
 
-## 本套件原创的 OpenCode 移植
+## 本套件编写的命令
 
 - `clean_gone.md`
 - `commit.md`
