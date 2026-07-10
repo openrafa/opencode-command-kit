@@ -2,7 +2,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-Portable OpenCode **slash commands** and a small **agent** persona. Install from scratch into `~/.config/opencode/` — no live provider config included.
+OpenCode **slash commands** and a small **agent** persona. Part of the RAFA stack: mostly adapted from upstream, with a few RAFA-original commands. Install into `~/.config/opencode/`; no live provider config included.
 
 **Suite hub:** [opencode-methodology](https://github.com/openrafa/opencode-methodology) → full path: [Install from scratch](https://github.com/openrafa/opencode-methodology/blob/main/docs/install-from-scratch.md).
 
@@ -53,7 +53,7 @@ The installer does **not** write `opencode.json`, install plugins, or touch prov
 ## Contents
 
 - `commands/` — 15 OpenCode slash commands
-- `agents/ponytail.md` — portable agent persona
+- `agents/ponytail.md` — RAFA-adapted agent persona
 - `docs/command-catalog.md` — grouping and intent
 - `docs/attribution.md` — provenance ([中文](docs/attribution.zh-CN.md))
 

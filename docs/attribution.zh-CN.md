@@ -40,6 +40,6 @@
 
 ## Agent
 
-- `agents/ponytail.md` — 本套件维护的可移植极简 persona。除非后续补充上游声明，否则按 RAFA 维护处理。
+- `agents/ponytail.md` — 本套件维护的 RAFA 适配极简 persona。除非后续补充上游声明，否则按 RAFA 维护处理。
 
 再发布衍生文件时请保留上游声明。

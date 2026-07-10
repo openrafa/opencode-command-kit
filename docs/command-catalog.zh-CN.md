@@ -21,7 +21,7 @@
 ## Agent 与 Skill 编写
 
 - `/mcp-builder`：帮助构建 MCP server。
-- `/skill-creator`：帮助编写可移植 skill。
+- `/skill-creator`：帮助编写 RAFA 套件内的 OpenCode skill。
 - `/agents-md-improver`：审计并改进 `AGENTS.md`。
 - `/agents-md-revise`：把会话学习写入项目规则。
 

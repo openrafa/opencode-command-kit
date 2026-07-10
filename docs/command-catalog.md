@@ -21,7 +21,7 @@
 ## Agent and Skill Authoring
 
 - `/mcp-builder`: build MCP servers
-- `/skill-creator`: author portable skill files
+- `/skill-creator`: author OpenCode skill files for the RAFA bundle
 - `/agents-md-improver`: audit and improve AGENTS.md
 - `/agents-md-revise`: revise project guidance from session learnings
 

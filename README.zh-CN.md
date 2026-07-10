@@ -2,7 +2,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-可移植的 OpenCode **slash commands** 与轻量 **agent** persona。从零安装到 `~/.config/opencode/`，不包含任何 live provider 配置。
+OpenCode **slash commands** 与轻量 **agent** persona。属于 RAFA 方案：多数改编自上游，少量 RAFA 自研命令。安装到 `~/.config/opencode/`，不包含 live provider 配置。
 
 **套件入口：** [opencode-methodology](https://github.com/openrafa/opencode-methodology) → 完整路径：[从零安装](https://github.com/openrafa/opencode-methodology/blob/main/docs/install-from-scratch.zh-CN.md)。
 
@@ -53,7 +53,7 @@ bash scripts/install.sh
 ## 内容
 
 - `commands/` — 15 个 OpenCode slash commands
-- `agents/ponytail.md` — 可移植 agent persona
+- `agents/ponytail.md` — RAFA 适配的 agent persona
 - `docs/command-catalog.md` — 分类与用途
 - `docs/attribution.zh-CN.md` — 归属（[English](docs/attribution.md)）
 

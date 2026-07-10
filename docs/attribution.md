@@ -40,6 +40,6 @@ From / adapted after [opencode-power-pack](https://github.com/waybarrios/opencod
 
 ## Agent
 
-- `agents/ponytail.md` — portable minimalist persona maintained in this kit. Treat as RAFA-maintained unless an upstream notice is added later.
+- `agents/ponytail.md` — RAFA-adapted minimalist persona maintained in this kit. Treat as RAFA-maintained unless an upstream notice is added later.
 
 Keep upstream notices when publishing derived files.
