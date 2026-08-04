@@ -2,6 +2,10 @@
 
 > 语言：[English](command-catalog.md) · [中文](command-catalog.zh-CN.md)
 
+## 引导
+
+- `/get-started`：初始化 RAFA 套件——共享 `~/.agents/skills`、命令集、skill 运行时、可选 OMOS——全部来自 openrafa 仓库
+
 ## 审查与安全
 
 - `/code-review`：多视角代码审查。

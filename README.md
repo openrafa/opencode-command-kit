@@ -19,24 +19,25 @@ Details: [`docs/attribution.md`](docs/attribution.md) · [中文](docs/attributi
 ## Getting started
 
 1. Install [OpenCode](https://opencode.ai). Optional: [OMOS](https://github.com/code-yeongyu/oh-my-openagent) via `bunx oh-my-openagent install`.
-2. Clone and review:
+2. Fastest path — bootstrap the whole suite, then come back here:
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/openrafa/RAFA/main/get-started.sh)
+```
+
+Or install just this kit:
 
 ```bash
 git clone https://github.com/openrafa/opencode-command-kit.git
 cd opencode-command-kit
 # skim docs/command-catalog.md and docs/attribution.md
-```
-
-3. Install into the OpenCode config directory:
-
-```bash
 bash scripts/install.sh --dry-run
 bash scripts/install.sh
 # → ~/.config/opencode/commands/ and ~/.config/opencode/agents/
 ```
 
-4. Reload OpenCode. Try `/code-review`, `/feature-dev`, `/agents-md-improver`, or `/commit`.
-5. Keep team conventions in repo-root **`AGENTS.md`** only.
+3. Reload OpenCode. Try `/get-started`, `/code-review`, `/feature-dev`, `/agents-md-improver`, or `/commit`.
+4. Keep team conventions in repo-root **`AGENTS.md`** only.
 
 Custom target: `bash scripts/install.sh --target /path/to/opencode-config` (see [`examples/install-layout.md`](examples/install-layout.md)).
 
@@ -44,15 +45,15 @@ Custom target: `bash scripts/install.sh --target /path/to/opencode-config` (see 
 
 ```text
 ~/.config/opencode/
-├── commands/     # 15 slash-command markdown files
-└── agents/       # ponytail.md
+├── commands/     # 16 slash-command markdown files
+└── agents/       # ponytail.md (optional persona)
 ```
 
-The installer does **not** write `opencode.json`, install plugins, or touch providers.
+The installer does **not** write `opencode.json`, install plugins, or touch providers. Skills install separately into `~/.agents/skills/` (see the wiki / writing skill repos).
 
 ## Contents
 
-- `commands/` — 15 OpenCode slash commands
+- `commands/` — 16 OpenCode slash commands, including `/get-started` (RAFA stack bootstrap)
 - `agents/ponytail.md` — RAFA-adapted agent persona
 - `docs/command-catalog.md` — grouping and intent
 - `docs/attribution.md` — provenance ([中文](docs/attribution.zh-CN.md))

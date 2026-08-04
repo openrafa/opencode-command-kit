@@ -2,6 +2,10 @@
 
 > Language: [English](command-catalog.md) · [中文](command-catalog.zh-CN.md)
 
+## Bootstrap
+
+- `/get-started`: initialize the RAFA stack — shared `~/.agents/skills`, command kit, skill runtime, optional OMOS — from the openrafa repos
+
 ## Review and Security
 
 - `/code-review`: multi-perspective code review
